@@ -1,7 +1,7 @@
 <p align="center"><img src="icon.png" width="128" alt=""></p>
 <h1 align="center">Trúc Tune</h1>
 <p align="center">Record your bamboo flute over a backing track, and make it sound like a record.<br>Thu tiếng sáo trúc trên nền nhạc, và cho tiếng sáo hay như trong đĩa.</p>
-<p align="center"><a href="https://github.com/lesyhau/tructune-releases/releases/latest"><b>Download for Windows / Tải cho Windows</b></a></p>
+<p align="center"><a href="https://tructune.truc.studio/download"><b>Download for Windows / Tải cho Windows</b></a></p>
 
 ![Trúc Tune](screenshot.png)
 
