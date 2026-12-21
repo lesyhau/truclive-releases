@@ -19,7 +19,7 @@ This repository holds the downloads, not the source code. [Report a problem or a
 
 ## Tiếng Việt
 
-Trúc Tune thu tiếng sáo cùng lúc với nhạc đang phát trên máy tính. Trên một bảng điều khiển có đo cao độ, chỉnh cao độ, cân bằng tần số, bộ nén, tiếng vang và tiếng vọng, cùng các âm sắc sẵn cho sáo trúc, sáo dizi và tiêu. Trúc Tune căn cho hai bản thu khớp nhau, giữ lại mọi bản thu và xuất ra WAV.
+Trúc Tune thu tiếng sáo cùng lúc với nhạc đang phát trên máy tính. Trên một bảng điều khiển có tuner, chỉnh cao độ, EQ, compressor, reverb và delay, cùng các preset cho sáo trúc, sáo dizi và tiêu. Trúc Tune căn cho hai track khớp nhau, giữ lại mọi bản thu và xuất ra WAV.
 
 - **Cần có** Windows 10 hoặc 11, 64-bit, một micro và tai nghe.
 - **Cài đặt:** mở tệp cài đặt trong [bản mới nhất](https://github.com/lesyhau/tructune-releases/releases/latest). Tệp chưa có chứng chỉ ký của Windows nên Windows có thể cảnh báo: chọn **More info**, rồi **Run anyway**.
