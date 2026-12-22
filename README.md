@@ -7,27 +7,27 @@
 
 ## English
 
-Trúc Tune records your flute and the music your computer plays, at the same time. It has a tuner, pitch correction, EQ, compressors, reverb and delay on one panel, and presets for sáo trúc, dizi and xiao. It lines up the two tracks, keeps every take, and exports to WAV.
+Trúc Tune records your flute and the music your computer plays, at the same time. It has pitch correction, EQ, compressors, reverb and delay on one panel, twelve presets for sáo trúc, dizi, xiao and the voice, and your own. It lines up the two tracks, keeps every take, and exports to WAV.
 
 - **Needs** Windows 10 or 11, 64-bit, a microphone, and headphones.
 - **Install:** open the setup file from [the latest release](https://github.com/lesyhau/tructune-releases/releases/latest). The file is not signed with a Windows certificate yet, so Windows may warn you: choose **More info**, then **Run anyway**.
 - **Updates** download by themselves, and are installed when you press the button in the title bar.
-- **Your recordings stay on your computer**, in `Music\Truc Tune`. Trúc Tune goes online only to look for and download updates here on GitHub.
+- **Your recordings stay on your computer**, in `Music\Truc Tune`. Trúc Tune goes online to look for and download updates here on GitHub, to activate a license key you enter, and to send a problem report when you press Send report. The [privacy policy](https://tructune.truc.studio/privacy/) says exactly what is sent.
 - **Free** during early access.
 
-This repository holds the downloads, not the source code. [Report a problem or ask a question](https://github.com/lesyhau/tructune-releases/issues).
+This repository holds the downloads, not the source code. To report a problem, use **Help > Report a problem** in the app, or [the form on truc.studio](https://truc.studio/report/?app=tructune).
 
 ## Tiếng Việt
 
-Trúc Tune thu tiếng sáo cùng lúc với nhạc đang phát trên máy tính. Trên một bảng điều khiển có tuner, chỉnh cao độ, EQ, compressor, reverb và delay, cùng các preset cho sáo trúc, sáo dizi và tiêu. Trúc Tune căn cho hai track khớp nhau, giữ lại mọi bản thu và xuất ra WAV.
+Trúc Tune thu tiếng sáo cùng lúc với nhạc đang phát trên máy tính. Trên một bảng điều khiển có chỉnh cao độ, EQ, compressor, reverb và delay, mười hai preset cho sáo trúc, sáo dizi, tiêu và giọng hát, cùng preset của riêng bạn. Trúc Tune căn cho hai track khớp nhau, giữ lại mọi bản thu và xuất ra WAV.
 
 - **Cần có** Windows 10 hoặc 11, 64-bit, một micro và tai nghe.
 - **Cài đặt:** mở tệp cài đặt trong [bản mới nhất](https://github.com/lesyhau/tructune-releases/releases/latest). Tệp chưa có chứng chỉ ký của Windows nên Windows có thể cảnh báo: chọn **More info**, rồi **Run anyway**.
 - **Bản cập nhật** tự tải về, và được cài khi bạn bấm nút trên thanh tiêu đề.
-- **Bản thu nằm lại trên máy của bạn**, trong `Music\Truc Tune`. Trúc Tune chỉ lên mạng để tìm và tải bản cập nhật từ GitHub.
+- **Bản thu nằm lại trên máy của bạn**, trong `Music\Truc Tune`. Trúc Tune lên mạng để tìm và tải bản cập nhật từ GitHub, để kích hoạt mã giấy phép bạn nhập, và để gửi báo lỗi khi bạn bấm Gửi báo lỗi. [Chính sách quyền riêng tư](https://tructune.truc.studio/vi/privacy/) nói rõ những gì được gửi.
 - **Miễn phí** trong giai đoạn dùng sớm.
 
-Kho này chứa tệp tải về, không có mã nguồn. [Báo lỗi hoặc đặt câu hỏi](https://github.com/lesyhau/tructune-releases/issues).
+Kho này chứa tệp tải về, không có mã nguồn. Để báo lỗi, dùng **Trợ giúp > Báo lỗi** trong ứng dụng, hoặc [biểu mẫu trên truc.studio](https://truc.studio/vi/report/?app=tructune).
 
 ---
 
